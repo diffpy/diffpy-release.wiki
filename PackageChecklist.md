@@ -1,4 +1,4 @@
-## Release checklist for each DiffPy Python package
+## Release checklist for diffpy.SomeThing package.
 
 See the trunk directory https://github.com/diffpy/diffpy.srreal for reference examples (so far in progress)
 
