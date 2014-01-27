@@ -67,7 +67,6 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 1. Check that `python setup.py install` run from the git repository produces working installation (reuse the virtualenv and test commands from above)
 1. Check that `python test` run in the git repo executes unit tests and they all pass.
 
-### Footnotes
+### Resources
 
-* [pywhichmodule script](https://gist.github.com/pavoljuhas/8657001)
-* [pypath script](https://gist.github.com/pavoljuhas/8657134) can be also useful
+Gist with [pywhichmodule and pypath scripts](https://gist.github.com/pavoljuhas/8657001) that should help with verifying package installation.
