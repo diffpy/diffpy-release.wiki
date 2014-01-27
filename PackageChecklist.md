@@ -1,6 +1,6 @@
 ## Release checklist for diffpy.SomeThing package.
 
-See the trunk directory https://github.com/diffpy/diffpy.srreal for reference examples (so far in progress)
+See the trunk directory https://github.com/diffpy/diffpy.srreal for reference examples (so far a work in progress)
 
 ### Source Files
 
@@ -8,10 +8,16 @@ See the trunk directory https://github.com/diffpy/diffpy.srreal for reference ex
 1. executable bit is set only for source files that are intended to be run as a script
 1. No trailing spaces, no Windows CRLF line ends, no TAB characters at all.
 
+### User manual
+
+1. The package contains doc/manual directory with sphinx documentation project set up as for [diffpy.srreal](https://github.com/diffpy/diffpy.srreal/tree/develop/doc/manual).
+1. `make html` compiles with no warnings and `make publish` does push to the `gh-pages` branch.
+1. For package diffpy.**SomeThing** the URL `http://diffpy.github.io/doc/SomeThing` redirects to http://`diffpy.github.io/diffpy.SomeThing`, i.e., the published gh-pages branch from the main GitHub repository.
+
 ### README.txt
 
 First line is the package full name with a few-word description.
-This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at http://diffpy.github.io/diffpy.FixMe/ 
+This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at `http://diffpy.github.io/doc/SomeThing/`.
 
 REQUIREMENTS section lists the dependencies needed to install the package, the `sudo apt-get install` command for Linux and `port install` command for MacPorts.
 
