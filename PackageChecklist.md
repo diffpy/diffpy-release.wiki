@@ -53,17 +53,17 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 
 1. check that a source bundle from `python setup.py sdist --keep-temp` contains correct files.
 1. test installation from a source bundle to virtual Python environment works and passes all tests.  Example:
-```shell
-virtualenv --system-site-packages /tmp/tenv1
-source /tmp/tenv1/activate
-easy_install TheSourceTarBall
-
-# verify location and version of the installed package
-pywhichmodule -gv diffpy.FixMe
-
-# execute package unit tests
-python -m diffpy.FixMe.tests.run
-```
+   ```shell
+   virtualenv --system-site-packages /tmp/tenv1
+   source /tmp/tenv1/activate
+   easy_install TheSourceTarBall
+   
+   # verify location and version of the installed package
+   pywhichmodule -gv diffpy.FixMe
+   
+   # execute package unit tests
+   python -m diffpy.FixMe.tests.run
+   ```
 1. Check that `python setup.py install` run from the git repository produces working installation (reuse the virtualenv and test commands from above)
 1. Check that `python test` run in the git repo executes unit tests and they all pass.
 
