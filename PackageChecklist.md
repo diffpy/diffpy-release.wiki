@@ -40,7 +40,8 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 1. File docstring gives full Python name of the package, brief description of its functionality, and lists executable scripts that get installed if any.
 1. `version` is extracted from git data, `python setup.py egg_info` updates diffpy/FixMe/version.cfg and sets it to right values.
 1. `install_requires` entry is up-to-date
-1. `dependency_links` is set to  `['http://www.diffpy.org/packages/']`
+1. ~~`dependency_links` is set to  `['http://www.diffpy.org/packages/']`~~<br>
+   remove the `dependency_links` argument
 1. `author` is set to the package main author.  `author_email` is working.
 1. `maintainter` and maintainer_email` are set if different from the author
 1. `license` is set to "BSD, see LICENSE.txt"
