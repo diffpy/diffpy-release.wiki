@@ -42,6 +42,7 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 1. `install_requires` entry is up-to-date
 1. ~~`dependency_links` is set to  `['http://www.diffpy.org/packages/']`~~<br>
    remove the `dependency_links` argument
+1. `url` points to the package GitHub page
 1. `author` is set to the package main author.  `author_email` is working.
 1. `maintainter` and maintainer_email` are set if different from the author
 1. `license` is set to "BSD, see LICENSE.txt"
