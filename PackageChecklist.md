@@ -6,6 +6,7 @@ See the trunk directory https://github.com/diffpy/diffpy.srreal for reference ex
 
 1. all Python sources start with a hash-bang line '#!/usr/bin/env python'
 1. executable bit is set only for source files that are intended to be run as a script
+1. Remove all `__id__ = "$Id$"` lines.  We do not use subversion keyword expansion anymore.
 1. No trailing spaces, no Windows CRLF line ends, no TAB characters at all.
 
 ### User manual
