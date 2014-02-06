@@ -44,8 +44,12 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 1. ~~`dependency_links` is set to  `['http://www.diffpy.org/packages/']`~~<br>
    remove the `dependency_links` argument
 1. `url` points to the package GitHub page
-1. `author` is set to the package main author.  `author_email` is working.
-1. `maintainter` and maintainer_email` are set if different from the author
+1. author and author_email are set as:
+   ```Python
+   author = "Simon J.L. Billinge group",
+   author_email = "sb2896@columbia.edu",
+   ```
+1. `maintainter` and `maintainer_email` are set to the _current_ package maintainer
 1. `license` is set to "BSD, see LICENSE.txt"
 1. `keywords` are set and meaningful
 1. `data_files` include all files in .../tests/testdata/ directory, diffpy/FixMe/version.cfg, any other data files needed by the package
