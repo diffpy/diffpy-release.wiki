@@ -45,10 +45,12 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
    remove the `dependency_links` argument
 1. `url` points to the package GitHub page
 1. author and author_email are set as:
+
    ```Python
    author = "Simon J.L. Billinge group",
-   author_email = "sb2896@columbia.edu",
+   author_email = "FIXME@columbia.edu",
    ```
+
 1. `maintainter` and `maintainer_email` are set to the _current_ package maintainer
 1. `license` is set to "BSD, see LICENSE.txt"
 1. `keywords` are set and meaningful
