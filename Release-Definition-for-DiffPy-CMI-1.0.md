@@ -6,7 +6,6 @@ or in case of binary incompatible Linux version.
 ## Supported OS
 
 There will be 2 bundle files for 32 and 64-bit versions of Ubuntu 12.04.
-If time permits, we shall also add bundle for Mac OS X built from macports.
 
 ## Dependencies
 
@@ -28,6 +27,4 @@ required software.
 * freeze dependencies versions obtained by 01-fetchsources
 * create signed tag "diffpy-cmi-1.0" for this repo.  Use the release
   feature on this repo to attach bundle files
-  `diffpy-cmi-1.0-u12x32.tar.gz` and `diffpy-cmi-1.0-u12x64.tar.gz` (optionally
-  also `diffpy-cmi-1.0-darwinNNN.tar.gz`).
-      
+  `diffpy-cmi-1.0-u12x32.tar.gz` and `diffpy-cmi-1.0-u12x64.tar.gz`.
