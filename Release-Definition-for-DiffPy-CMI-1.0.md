@@ -24,7 +24,7 @@ required software.
 
 ## Release Checklist
 
-- [ ] [PackageChecklist] completed for all of our included packages
+- [ ] [[PackageChecklist]] completed for all of our included packages
 - [ ] freeze dependencies versions obtained by 01-fetchsources
 - [ ] create signed tag "diffpy-cmi-1.0" for this repo.  Use the release feature on this repo to
       attach bundle files `diffpy-cmi-1.0-u12x32.tar.gz` and `diffpy-cmi-1.0-u12x64.tar.gz`
