@@ -40,9 +40,9 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 
 1. File docstring gives full Python name of the package, brief description of its functionality, and lists executable scripts that get installed if any.
 1. `version` is extracted from git data, `python setup.py egg_info` updates diffpy/FixMe/version.cfg and sets it to right values.
-1. `install_requires` entry is up-to-date
+1. `install_requires` includes any necessary diffpy dependencies or lightweight packages from PyPI.  It must NOT include any dependencies that are in the system package manager; those belong to the REQUIREMENTS section of README.txt.
 1. ~~`dependency_links` is set to  `['http://www.diffpy.org/packages/']`~~<br>
-   remove the `dependency_links` argument
+   `dependency_links` entry is removed or set to `[]`.
 1. `url` points to the package GitHub page
 1. author and author_email are set as:
 
@@ -55,8 +55,7 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 1. `license` is set to "BSD, see LICENSE.txt"
 1. `keywords` are set and meaningful
 1. `include_package_data = True` - this will include any data files that
-   are under the diffpy directory (e.g., .../version.cfg, .../tests/testdata).
-
+   are under the diffpy directory (e.g., .../version.cfg, .../tests/testdata).<br>
    If package needs any other data files, list them in the `data_files`
    entry.
 1. `test_suite` is `diffpy.FixMe.tests.run`, `python setup.py test` works
