@@ -34,7 +34,8 @@ The file lists package authors one per line ordered by their contributions. Simo
 
 ### LICENSE.txt
 
-Make sure it is up to date or open a ticket on the package GitHub repository to fix the license once its text is ready.
+License text is the approved BNL license.  If not available, create an issue
+in the package GitHub repository.
 
 ### setup.py
 
