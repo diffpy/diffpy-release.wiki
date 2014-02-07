@@ -70,7 +70,7 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 1. test installation from a source bundle to virtual Python environment works and passes all tests.  Example:
    ```shell
    virtualenv --system-site-packages /tmp/tenv1
-   source /tmp/tenv1/activate
+   source /tmp/tenv1/bin/activate
    easy_install TheSourceTarBall
    
    # verify location and version of the installed package
