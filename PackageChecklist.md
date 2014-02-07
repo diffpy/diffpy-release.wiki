@@ -86,7 +86,7 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
    python -m diffpy.FixMe.tests.run
    ```
 1. Check that `python setup.py install` run from the git repository produces working installation (reuse the virtualenv and test commands from above)
-1. Check that `python test` run in the git repo executes unit tests and they all pass.
+1. Check that `python setup.py test` run in the git repo executes unit tests and they all pass.
 
 ### Resources
 
