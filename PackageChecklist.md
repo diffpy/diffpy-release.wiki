@@ -71,7 +71,7 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 
 1. check that a source bundle from `python setup.py sdist --keep-temp` contains correct files.
 1. test installation from a source bundle to virtual Python environment works and passes all tests.
-   Example (get pywhichmodule script from the link below):
+   Example (install pywhichmodule first, see below):
    ```shell
    virtualenv --system-site-packages /tmp/tenv1
    source /tmp/tenv1/bin/activate
