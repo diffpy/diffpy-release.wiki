@@ -26,7 +26,7 @@ INSTALLATION section gives installation command-lines for `python setup.py insta
 
 CONTRIBUTION section should give the project GitHub URL, show how to install the package in a developer mode, encourage contributors to fork it and send us pull requests.  
 
-CONTACTS section gives package GitHub URL, the main project URL at www.diffpy.org and Simon as the main contact person.
+CONTACTS section gives ~~package GitHub URL,~~ the main project URL at www.diffpy.org and Simon as the main contact person.
 
 ### AUTHORS.txt
 
