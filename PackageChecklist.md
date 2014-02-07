@@ -71,14 +71,16 @@ Make sure it is up to date or open a ticket on the package GitHub repository to 
 
 1. check that a source bundle from `python setup.py sdist --keep-temp` contains correct files.
 1. test installation from a source bundle to virtual Python environment works and passes all tests.
-   Example (install pywhichmodule first, see below):
+   Example:
    ```shell
    virtualenv --system-site-packages /tmp/tenv1
    source /tmp/tenv1/bin/activate
    easy_install TheSourceTarBall
    
-   # verify location and version of the installed package
-   pywhichmodule -gv diffpy.FixMe
+   # verify location and version of the installed package, ie,
+   # the FILE and VERSION values in pydoc output
+   cd /tmp      # get out from the package source tree
+   python -m pydoc diffpy.FixMe
    
    # execute package unit tests
    python -m diffpy.FixMe.tests.run
