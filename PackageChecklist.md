@@ -22,7 +22,7 @@ This is followed by a paragraph with more detailed description of package functi
 
 REQUIREMENTS section lists the dependencies needed to install the package, the `sudo apt-get install` command for Linux and `port install` command for MacPorts.
 
-INSTALLATION section gives installation command-lines for `python setup.py install` and `easy_install diffpy.FixMe`.  FIXME{If `easy_install GitHubURL` works, include it as well.} 
+INSTALLATION section gives installation command-lines for `python setup.py install` and `easy_install diffpy.FixMe`.
 
 CONTRIBUTION section should give the project GitHub URL, show how to install the package in a developer mode, encourage contributors to fork it and send us pull requests.  
 
