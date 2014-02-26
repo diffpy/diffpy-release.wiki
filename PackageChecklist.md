@@ -13,18 +13,18 @@ See the trunk directory https://github.com/diffpy/diffpy.srreal for reference ex
 
 1. The package contains doc/manual directory with sphinx documentation project set up as for [diffpy.srreal](https://github.com/diffpy/diffpy.srreal/tree/develop/doc/manual).
 1. `make html` compiles with no warnings and `make publish` does push to the `gh-pages` branch.
-1. For package diffpy.**SomeThing** the URL `http://diffpy.github.io/doc/SomeThing` redirects to http://`diffpy.github.io/diffpy.SomeThing`, i.e., the published gh-pages branch from the main GitHub repository.
+1. For package diffpy.**SomeThing** the URL `http://diffpy.github.io/doc/SomeThing` redirects to `http://diffpy.github.io/diffpy.SomeThing`, i.e., the published gh-pages branch from the main GitHub repository.
 
-### README.txt
+### README.md
 
 First line is the package full name with a few-word description.
-This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at `http://diffpy.github.io/doc/SomeThing/`.
+This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at `http://www.diffpy.org/doc/SomeThing/`.
 
 REQUIREMENTS section lists the dependencies needed to install the package, the `sudo apt-get install` command for Linux and `port install` command for MacPorts.
 
 INSTALLATION section gives installation command-lines for `python setup.py install` and `easy_install diffpy.FixMe`.
 
-CONTRIBUTION section should give the project GitHub URL, show how to install the package in a developer mode, encourage contributors to fork it and send us pull requests.  
+DEVELOPMENT ~~CONTRIBUTION~~ section should give the project GitHub URL, show how to install the package in a developer mode, encourage contributors to fork it and send us pull requests.  
 
 CONTACTS section gives ~~package GitHub URL,~~ the main project URL at www.diffpy.org and Simon as the main contact person.
 
