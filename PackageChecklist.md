@@ -18,13 +18,13 @@ See the trunk directory https://github.com/diffpy/diffpy.srreal for reference ex
 ### README.md
 
 First line is the package full name with a few-word description.
-This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at `http://www.diffpy.org/doc/SomeThing/`.
+This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at ~~http://www.diffpy.org/doc/SomeThing/~~ http://diffpy.github.io/diffpy.SomeThing.
 
 REQUIREMENTS section lists the dependencies needed to install the package, the `sudo apt-get install` command for Linux and `port install` command for MacPorts.
 
 INSTALLATION section gives installation command-lines for `python setup.py install` and `easy_install diffpy.FixMe`.
 
-DEVELOPMENT ~~CONTRIBUTION~~ section should give the project GitHub URL, show how to install the package in a developer mode, encourage contributors to fork it and send us pull requests.  
+DEVELOPMENT ~~CONTRIBUTION~~ section should give the project GitHub URL, show how to install the package in a developer mode, encourage contributors to fork it and send us pull requests.
 
 CONTACTS section gives ~~package GitHub URL,~~ the main project URL at www.diffpy.org and Simon as the main contact person.
 
@@ -42,7 +42,7 @@ in the package GitHub repository.
 1. File docstring gives full Python name of the package, brief description of its functionality, and lists executable scripts that get installed if any.
 1. `version` is extracted from git data, `python setup.py egg_info` updates diffpy/FixMe/version.cfg and sets it to right values.
 1. `install_requires` includes any necessary diffpy dependencies or lightweight packages from PyPI.  It must NOT include any dependencies that are in the system package manager; those belong to the REQUIREMENTS section of README.txt.
-1. ~~`dependency_links` is set to  `['http://www.diffpy.org/packages/']`~~<br>
+1. ~~dependency_links is set to  ['http://www.diffpy.org/packages/']~~<br>
    `dependency_links` entry is removed or set to `[]`.
 1. `url` points to the package GitHub page
 1. author and author_email are set as:
