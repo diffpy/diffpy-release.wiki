@@ -15,7 +15,10 @@ See the trunk directory https://github.com/diffpy/diffpy.srreal for reference ex
 1. `make html` compiles with no warnings and `make publish` does push to the `gh-pages` branch.
 1. For package diffpy.**SomeThing** the URL `http://diffpy.github.io/doc/SomeThing` redirects to `http://diffpy.github.io/diffpy.SomeThing`, i.e., the published gh-pages branch from the main GitHub repository.
 
-### README.md
+### README.rst
+
+File has .rst extension and is written in reStructuredText (rst) format.  For a primer on rst syntax
+see http://sphinx-doc.org/rest.html or look at the README.rst file in the pyobjcryst package.
 
 First line is the package full name with a few-word description.
 This is followed by a paragraph with more detailed description of package functionality and with a URL of the user manual at ~~http://www.diffpy.org/doc/SomeThing/~~ http://diffpy.github.io/diffpy.SomeThing.
