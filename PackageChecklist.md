@@ -95,6 +95,7 @@ in the package GitHub repository.
 ### Conda release checklist
 
 1. merge branch license from diffpy/diffpy-release
+1. update README.rst with conda information
 1. make sure build number in meta.yaml is 0
 1. update FALLBACK_VERSION to the new release number X.Y
 1. create signed tag vX.Y, include list of changes since previous release in tag description
@@ -103,6 +104,7 @@ in the package GitHub repository.
 1. create new release on github, attach source archive and include its MD5 on
    the release page
 1. use `twine` to upload the tar bundle to PyPI.
+1. rebuild the manual and push it to the gh-pages branch.
 
 ### Resources
 
