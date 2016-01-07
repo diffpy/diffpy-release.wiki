@@ -94,6 +94,7 @@ in the package GitHub repository.
 
 ### Conda release checklist
 
+1. merge branch license from diffpy/diffpy-release
 1. make sure build number in meta.yaml is 0
 1. update FALLBACK_VERSION to the new release number X.Y
 1. create signed tag vX.Y, include list of changes since previous release in tag description
