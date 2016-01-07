@@ -80,17 +80,28 @@ in the package GitHub repository.
    virtualenv --system-site-packages /tmp/tenv1
    source /tmp/tenv1/bin/activate
    easy_install TheSourceTarBall
-   
+
    # verify location and version of the installed package, ie,
    # the FILE and VERSION values in pydoc output
    cd /tmp      # get out from the package source tree
    python -m pydoc diffpy.FixMe
-   
+
    # execute package unit tests
    python -m diffpy.FixMe.tests.run
    ```
 1. Check that `python setup.py install` run from the git repository produces working installation (reuse the virtualenv and test commands from above)
 1. Check that `python setup.py test` run in the git repo executes unit tests and they all pass.
+
+### Conda release checklist
+
+1. make sure build number in meta.yaml is 0
+1. update FALLBACK_VERSION to the new release number X.Y
+1. create signed tag vX.Y, include list of changes since previous release in tag description
+1. create conda packages and upload them to the diffpy channel
+1. use `makesdist` to create tar bundle
+1. create new release on github, attach source archive and include its MD5 on
+   the release page
+1. use `twine` to upload the tar bundle to PyPI.
 
 ### Resources
 
