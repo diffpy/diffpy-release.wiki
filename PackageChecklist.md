@@ -97,6 +97,7 @@ in the package GitHub repository.
 1. merge branch license from diffpy/diffpy-release
 1. fix issues reported by pyflakes
 1. update README.rst with conda information
+1. make sure setup.cfg is excluded in MANIFEST.in
 1. make sure build number in meta.yaml is 0
 1. make sure conda in travis uses only the diffpy channel
 1. support full version data in tagged git archives of Python packages
