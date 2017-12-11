@@ -95,11 +95,13 @@ in the package GitHub repository.
 ### Conda release checklist
 
 1. merge branch license from diffpy/diffpy-release
+1. review all FIXME and TODO labels
+1. review deprecation warnings and remove obsolete code.
 1. fix issues reported by pyflakes
 1. update README.rst with conda information
 1. make sure build number in meta.yaml is 0
 1. make sure conda in travis uses only the diffpy channel
-1. update FALLBACK_VERSION to the new release number X.Y
+1. update `FALLBACK_VERSION` to the new release number `X.Y`.
 1. create signed tag vX.Y, include list of changes since previous release in tag description
 1. create conda packages and upload them to the diffpy channel
 1. use `makesdist` to create tar bundle
