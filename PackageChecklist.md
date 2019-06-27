@@ -101,7 +101,8 @@ in the package GitHub repository.
 1. update README.rst with conda information
 1. make sure build number in meta.yaml is 0
 1. make sure conda in travis uses only the diffpy channel
-1. update `FALLBACK_VERSION` to the new release number `X.Y`.
+1. add `CHANGELOG` section for the new release
+1. update `FALLBACK_VERSION` to the new release number `X.Y.Z`
 1. create signed tag vX.Y, include list of changes since previous release in tag description
 1. create conda packages and upload them to the diffpy channel
 1. use `makesdist` to create tar bundle
